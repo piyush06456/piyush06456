@@ -38,16 +38,16 @@
 
 <p align="center">
   <a href="https://github.com/piyush06456">
-    <img src="https://github-readme-stats.vercel.app/api?username=piyush06456&show_icons=true&theme=radical&hide_border=true&title_color=2563EB" alt="GitHub Stats" height="195" />
+    <img src="https://github-readme-stats.vercel.app/api?username=piyush06456&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;title_color=2563EB" alt="GitHub Stats" height="195" />
   </a>
   <a href="https://github.com/piyush06456">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyush06456&layout=compact&theme=radical&hide_border=true&title_color=2563EB" alt="Top Languages" height="195" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=piyush06456&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;title_color=2563EB" alt="Top Languages" height="195" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/piyush06456">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyush06456&theme=radical&hide_border=true&fire=2563EB&ring=2563EB" alt="GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=piyush06456&amp;theme=radical&amp;hide_border=true&amp;fire=2563EB&amp;ring=2563EB" alt="GitHub Streak" />
   </a>
 </p>
 
